@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Art Space</string>
+    <string name="button_previous">Previous</string>
+    <string name="button_next">Next</string>
+
+    <!-- Artwork 1 -->
+    <string name="art_title_1">Boyarishnya</string>
+    <string name="art_artist_1">Viktor Vasnetsov</string>
+    <string name="art_year_1">1884</string>
+
+    <!-- Artwork 2 -->
+    <string name="art_title_2">Bogatiry</string>
+    <string name="art_artist_2">Viktor Vasnetsov</string>
+    <string name="art_year_2">1881-1898</string>
+
+    <!-- Artwork 3 -->
+    <string name="art_title_3">Alyonushka</string>
+    <string name="art_artist_3">Viktor Vasnetsov</string>
+    <string name="art_year_3">1881</string>
+</resources>

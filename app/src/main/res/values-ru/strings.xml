@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Арт-галерея</string>
+    <string name="button_previous">Назад</string>
+    <string name="button_next">Вперёд</string>
+
+    <!-- Artwork 1 -->
+    <string name="art_title_1">Боярышня</string>
+    <string name="art_artist_1">Виктор Васнецов</string>
+    <string name="art_year_1">1884</string>
+
+    <!-- Artwork 2 -->
+    <string name="art_title_2">Богатыри</string>
+    <string name="art_artist_2">Виктор Васнецов</string>
+    <string name="art_year_2">1881-1898</string>
+
+    <!-- Artwork 3 -->
+    <string name="art_title_3">Алёнушка</string>
+    <string name="art_artist_3">Виктор Васнецов</string>
+    <string name="art_year_3">1881</string>
+</resources>
